@@ -42,33 +42,3 @@ TiantianKupa/
 ```
 
 > 详细模块交互流程与代码讲解见 [ARCHITECTURE_GUIDE.md](./ARCHITECTURE_GUIDE.md)。
-
----
-
-## 本地运行与编译
-
-### 1. 直接启动静态预览（推荐）
-```bash
-node server.js
-# 浏览器访问 http://localhost:8080/
-```
-
-### 2. 修改 TypeScript 后重新编译
-```bash
-egret build
-# 或直接使用 tsc 编译到 bin-debug/
-tsc -p tsconfig.json
-```
-
----
-
-## 云端部署（Antigravity Remote / Cloud Run）
-
-项目已内置零依赖 Node.js 静态入口 [server.js](./server.js) 与 [Dockerfile](./Dockerfile)，无需在云端安装 Egret 编译器：
-
-- **启动命令**：`node server.js`
-- **监听端口**：`process.env.PORT || 8080`（`0.0.0.0`）
-- **健康检查**：`GET /healthz` 返回 `200 OK`
-
-将仓库推送到 GitHub 后，在 **Antigravity Remote** 会话中关联本仓库并发送：
-> 请使用 Starter Tier 免费层把这个项目直接部署到 Cloud Run，启动命令是 `node server.js`（端口 8080），并给我公网访问链接。
