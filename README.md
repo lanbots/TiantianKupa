@@ -2,6 +2,8 @@
 
 基于 **Egret Engine 5.4.1**、**EUI/EXML** 与 **DragonBones** 开发的竖屏无尽跑酷 H5 游戏，采用 Q 版国潮三国美术风格与商业级分层架构。
 
+- **在线体验**：https://tt-kupao.cloud.run/
+
 ---
 
 ## 核心特性
