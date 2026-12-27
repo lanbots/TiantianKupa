@@ -1,0 +1,21 @@
+{
+	"skins": {
+		"eui.Button": "resource/eui_skins/BtnGreenSkin.exml",
+		"kupa.StartView": "resource/eui_skins/StartViewSkin.exml",
+		"kupa.HudView": "resource/eui_skins/HudViewSkin.exml",
+		"kupa.PauseView": "resource/eui_skins/PauseViewSkin.exml",
+		"kupa.GameOverView": "resource/eui_skins/GameOverViewSkin.exml"
+	},
+	"autoGenerateExmlsList": true,
+	"exmls": [
+		"resource/eui_skins/BtnBlueSkin.exml",
+		"resource/eui_skins/BtnCircleSkin.exml",
+		"resource/eui_skins/BtnGreenSkin.exml",
+		"resource/eui_skins/BtnOrangeSkin.exml",
+		"resource/eui_skins/GameOverViewSkin.exml",
+		"resource/eui_skins/HudViewSkin.exml",
+		"resource/eui_skins/PauseViewSkin.exml",
+		"resource/eui_skins/StartViewSkin.exml"
+	],
+	"path": "resource/default.thm.json"
+}

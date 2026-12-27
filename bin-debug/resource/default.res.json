@@ -1,0 +1,350 @@
+{
+	"groups": [
+		{
+			"keys": "runner_ske_json,runner_tex_json,runner_tex_png,bg_sky_day_png,bg_sky_dusk_png,bg_sky_night_png,bg_sky_fever_png,bg_clouds_png,bg_far_hills_png,bg_mid_city_png,bg_chasm_clouds_png,bg_chasm_blades_png,bg_chasm_mist_front_png,coin_png,star_png,magnet_png,shield_png,dash_png,barrier_png,overhead_png,monster_png,missile_png,ground_tile_png,ground_tile_fever_png,ground_cap_left_png,ground_cap_right_png,ground_cap_left_fever_png,ground_cap_right_fever_png,platform_float_png,platform_float_fever_png,spring_png,fx_sparkle_png,fx_shield_aura_png,fx_magnet_aura_png,fx_dash_aura_png,ui_panel_card_png,ui_panel_header_png,ui_hud_pill_png,ui_stat_row_png,ui_btn_green_png,ui_btn_green_down_png,ui_btn_blue_png,ui_btn_blue_down_png,ui_btn_orange_png,ui_btn_orange_down_png,ui_btn_circle_png,ui_btn_circle_down_png,ui_logo_banner_png,ui_badge_new_record_png,ui_bar_bg_png,ui_bar_fill_pink_png,ui_bar_fill_gold_png,ui_icon_pause_png,ui_icon_sound_on_png,ui_icon_sound_off_png,ui_icon_trophy_png,ui_icon_flag_png,ui_icon_fever_png,ui_icon_jump_png,ui_icon_slide_png,ui_warning_badge_png,ground_cap_left2_png,ground_cap_right2_png,ground_cap_left_fever2_png,ground_cap_right_fever2_png,bg_chasm_clouds2_png,bg_chasm_blades2_png,bg_chasm_mist_front2_png",
+			"name": "preload"
+		}
+	],
+	"resources": [
+		{
+			"url": "assets/dragonbones/runner_ske.json?v=sunny11",
+			"type": "json",
+			"name": "runner_ske_json"
+		},
+		{
+			"url": "assets/dragonbones/runner_tex.json?v=sunny11",
+			"type": "json",
+			"name": "runner_tex_json"
+		},
+		{
+			"url": "assets/dragonbones/runner_tex.png?v=sunny11",
+			"type": "image",
+			"name": "runner_tex_png"
+		},
+		{
+			"url": "assets/bg/bg_sky_day.png?v=sunny11",
+			"type": "image",
+			"name": "bg_sky_day_png"
+		},
+		{
+			"url": "assets/bg/bg_sky_dusk.png?v=sunny11",
+			"type": "image",
+			"name": "bg_sky_dusk_png"
+		},
+		{
+			"url": "assets/bg/bg_sky_night.png?v=sunny11",
+			"type": "image",
+			"name": "bg_sky_night_png"
+		},
+		{
+			"url": "assets/bg/bg_sky_fever.png?v=sunny11",
+			"type": "image",
+			"name": "bg_sky_fever_png"
+		},
+		{
+			"url": "assets/bg/bg_clouds.png?v=sunny11",
+			"type": "image",
+			"name": "bg_clouds_png"
+		},
+		{
+			"url": "assets/bg/bg_far_hills.png?v=sunny11",
+			"type": "image",
+			"name": "bg_far_hills_png"
+		},
+		{
+			"url": "assets/bg/bg_mid_city.png?v=sunny11",
+			"type": "image",
+			"name": "bg_mid_city_png"
+		},
+		{
+			"url": "assets/bg/bg_chasm_clouds.png?v=sunny11",
+			"type": "image",
+			"name": "bg_chasm_clouds_png"
+		},
+		{
+			"url": "assets/bg/bg_chasm_blades.png?v=sunny11",
+			"type": "image",
+			"name": "bg_chasm_blades_png"
+		},
+		{
+			"url": "assets/bg/bg_chasm_mist_front.png?v=sunny11",
+			"type": "image",
+			"name": "bg_chasm_mist_front_png"
+		},
+		{
+			"url": "assets/items/coin.png?v=sunny11",
+			"type": "image",
+			"name": "coin_png"
+		},
+		{
+			"url": "assets/items/star.png?v=sunny11",
+			"type": "image",
+			"name": "star_png"
+		},
+		{
+			"url": "assets/items/magnet.png?v=sunny11",
+			"type": "image",
+			"name": "magnet_png"
+		},
+		{
+			"url": "assets/items/shield.png?v=sunny11",
+			"type": "image",
+			"name": "shield_png"
+		},
+		{
+			"url": "assets/items/dash.png?v=sunny11",
+			"type": "image",
+			"name": "dash_png"
+		},
+		{
+			"url": "assets/obstacles/barrier.png?v=sunny11",
+			"type": "image",
+			"name": "barrier_png"
+		},
+		{
+			"url": "assets/obstacles/overhead.png?v=sunny11",
+			"type": "image",
+			"name": "overhead_png"
+		},
+		{
+			"url": "assets/obstacles/monster.png?v=sunny11",
+			"type": "image",
+			"name": "monster_png"
+		},
+		{
+			"url": "assets/obstacles/missile.png?v=sunny11",
+			"type": "image",
+			"name": "missile_png"
+		},
+		{
+			"url": "assets/platforms/ground_tile.png?v=sunny11",
+			"type": "image",
+			"name": "ground_tile_png"
+		},
+		{
+			"url": "assets/platforms/ground_tile_fever.png?v=sunny11",
+			"type": "image",
+			"name": "ground_tile_fever_png"
+		},
+		{
+			"url": "assets/platforms/ground_cap_left.png?v=sunny11",
+			"type": "image",
+			"name": "ground_cap_left_png"
+		},
+		{
+			"url": "assets/platforms/ground_cap_right.png?v=sunny11",
+			"type": "image",
+			"name": "ground_cap_right_png"
+		},
+		{
+			"url": "assets/platforms/ground_cap_left_fever.png?v=sunny11",
+			"type": "image",
+			"name": "ground_cap_left_fever_png"
+		},
+		{
+			"url": "assets/platforms/ground_cap_right_fever.png?v=sunny11",
+			"type": "image",
+			"name": "ground_cap_right_fever_png"
+		},
+		{
+			"url": "assets/platforms/platform_float.png?v=sunny11",
+			"type": "image",
+			"name": "platform_float_png"
+		},
+		{
+			"url": "assets/platforms/platform_float_fever.png?v=sunny11",
+			"type": "image",
+			"name": "platform_float_fever_png"
+		},
+		{
+			"url": "assets/platforms/spring.png?v=sunny11",
+			"type": "image",
+			"name": "spring_png"
+		},
+		{
+			"url": "assets/fx/fx_sparkle.png?v=sunny11",
+			"type": "image",
+			"name": "fx_sparkle_png"
+		},
+		{
+			"url": "assets/fx/fx_shield_aura.png?v=sunny11",
+			"type": "image",
+			"name": "fx_shield_aura_png"
+		},
+		{
+			"url": "assets/fx/fx_magnet_aura.png?v=sunny11",
+			"type": "image",
+			"name": "fx_magnet_aura_png"
+		},
+		{
+			"url": "assets/fx/fx_dash_aura.png?v=sunny11",
+			"type": "image",
+			"name": "fx_dash_aura_png"
+		},
+		{
+			"url": "assets/ui/ui_panel_card.png?v=sunny11",
+			"type": "image",
+			"name": "ui_panel_card_png"
+		},
+		{
+			"url": "assets/ui/ui_panel_header.png?v=sunny11",
+			"type": "image",
+			"name": "ui_panel_header_png"
+		},
+		{
+			"url": "assets/ui/ui_hud_pill.png?v=sunny11",
+			"type": "image",
+			"name": "ui_hud_pill_png"
+		},
+		{
+			"url": "assets/ui/ui_stat_row.png?v=sunny11",
+			"type": "image",
+			"name": "ui_stat_row_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_green.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_green_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_green_down.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_green_down_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_blue.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_blue_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_blue_down.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_blue_down_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_orange.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_orange_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_orange_down.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_orange_down_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_circle.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_circle_png"
+		},
+		{
+			"url": "assets/ui/ui_btn_circle_down.png?v=sunny11",
+			"type": "image",
+			"name": "ui_btn_circle_down_png"
+		},
+		{
+			"url": "assets/ui/ui_logo_banner.png?v=sunny11",
+			"type": "image",
+			"name": "ui_logo_banner_png"
+		},
+		{
+			"url": "assets/ui/ui_badge_new_record.png?v=sunny11",
+			"type": "image",
+			"name": "ui_badge_new_record_png"
+		},
+		{
+			"url": "assets/ui/ui_bar_bg.png?v=sunny11",
+			"type": "image",
+			"name": "ui_bar_bg_png"
+		},
+		{
+			"url": "assets/ui/ui_bar_fill_pink.png?v=sunny11",
+			"type": "image",
+			"name": "ui_bar_fill_pink_png"
+		},
+		{
+			"url": "assets/ui/ui_bar_fill_gold.png?v=sunny11",
+			"type": "image",
+			"name": "ui_bar_fill_gold_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_pause.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_pause_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_sound_on.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_sound_on_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_sound_off.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_sound_off_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_trophy.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_trophy_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_flag.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_flag_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_fever.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_fever_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_jump.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_jump_png"
+		},
+		{
+			"url": "assets/ui/ui_icon_slide.png?v=sunny11",
+			"type": "image",
+			"name": "ui_icon_slide_png"
+		},
+		{
+			"url": "assets/ui/ui_warning_badge.png?v=sunny11",
+			"type": "image",
+			"name": "ui_warning_badge_png"
+		},
+		{
+			"name": "ground_cap_left2_png",
+			"type": "image",
+			"url": "assets/platforms/ground_cap_left.png"
+		},
+		{
+			"name": "ground_cap_right2_png",
+			"type": "image",
+			"url": "assets/platforms/ground_cap_right.png"
+		},
+		{
+			"name": "ground_cap_left_fever2_png",
+			"type": "image",
+			"url": "assets/platforms/ground_cap_left_fever.png"
+		},
+		{
+			"name": "ground_cap_right_fever2_png",
+			"type": "image",
+			"url": "assets/platforms/ground_cap_right_fever.png"
+		},
+		{
+			"name": "bg_chasm_clouds2_png",
+			"type": "image",
+			"url": "assets/bg/bg_chasm_clouds.png"
+		},
+		{
+			"name": "bg_chasm_blades2_png",
+			"type": "image",
+			"url": "assets/bg/bg_chasm_blades.png"
+		},
+		{
+			"name": "bg_chasm_mist_front2_png",
+			"type": "image",
+			"url": "assets/bg/bg_chasm_mist_front.png"
+		}
+	]
+}

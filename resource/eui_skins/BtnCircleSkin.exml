@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<e:Skin class="BtnCircleSkin" states="up,down,disabled" width="80" height="80" xmlns:e="http://ns.egret.com/eui">
+    <e:Image width="100%" height="100%" source="ui_btn_circle_png" source.down="ui_btn_circle_down_png"/>
+    <e:Image id="iconDisplay" width="42" height="42" horizontalCenter="0" verticalCenter="-2" verticalCenter.down="1" touchEnabled="false"/>
+</e:Skin>

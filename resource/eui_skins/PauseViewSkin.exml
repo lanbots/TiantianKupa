@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<e:Skin class="PauseViewSkin" width="720" height="1440" xmlns:e="http://ns.egret.com/eui">
+    <e:Rect width="100%" height="100%" fillColor="0x171310" fillAlpha="0.62"/>
+
+    <!-- 暖白宣纸丝绢面板（参考图1下方米白鎏金边质感） -->
+    <e:Group id="panelGroup" horizontalCenter="0" verticalCenter="0" width="520" height="470">
+        <e:Image width="520" height="436" top="34" scale9Grid="60,60,120,120" source="ui_panel_card_png"/>
+        <e:Image width="360" height="84" horizontalCenter="0" top="0" source="ui_panel_header_png"/>
+        <e:Label text="暂 停 休 整" horizontalCenter="0" top="24" size="32" bold="true"
+                 textColor="0xFFF8EB"/>
+
+        <e:Button id="resumeBtn" label="继续行军" horizontalCenter="0" top="130" width="310" height="80" skinName="BtnGreenSkin"/>
+        <e:Button id="restartBtn" label="重新出征" horizontalCenter="0" top="232" width="310" height="80" skinName="BtnBlueSkin"/>
+        <e:Button id="homeBtn" label="返回城池" horizontalCenter="0" top="334" width="310" height="80" skinName="BtnOrangeSkin"/>
+    </e:Group>
+</e:Skin>

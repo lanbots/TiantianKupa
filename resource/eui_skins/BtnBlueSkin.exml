@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<e:Skin class="BtnBlueSkin" states="up,down,disabled" minHeight="60" minWidth="120" xmlns:e="http://ns.egret.com/eui">
+    <e:Image width="100%" height="100%" scale9Grid="36,24,248,48" alpha.disabled="0.5"
+             source="ui_btn_blue_png" source.down="ui_btn_blue_down_png"/>
+    <e:Label id="labelDisplay" top="0" bottom="6" bottom.down="2" top.down="3" left="24" right="24"
+             size="28" bold="true" textColor="0xFFFFFF" stroke="1.5" strokeColor="0x0369A1"
+             verticalAlign="middle" textAlign="center" touchEnabled="false"/>
+</e:Skin>

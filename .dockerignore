@@ -1,0 +1,12 @@
+src
+scripts
+template
+.vscode
+.wing
+.git
+node_modules
+*.md
+.DS_Store
+egretProperties.json
+tsconfig.json
+wingProperties.json

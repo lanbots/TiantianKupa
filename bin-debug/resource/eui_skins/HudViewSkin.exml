@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<e:Skin class="HudViewSkin" width="720" height="1440" xmlns:e="http://ns.egret.com/eui">
+    <!-- 顶部左：晴朗明快珍珠白金边资源条 -->
+    <e:Group top="22" left="22" width="380" height="98" touchEnabled="false">
+        <e:Image width="230" height="48" left="0" top="0" scale9Grid="36,24,108,24" source="ui_hud_pill_png"/>
+        <e:Label id="scoreLabel" text="0" left="34" verticalCenter="-25" size="28" bold="true" textColor="0x4A2B13"/>
+
+        <e:Image width="152" height="40" left="0" top="54" scale9Grid="36,24,108,24" source="ui_hud_pill_png"/>
+        <e:Image source="ui_icon_flag_png" width="24" height="24" left="20" top="62"/>
+        <e:Label id="distLabel" text="0 m" left="50" top="64" size="18" bold="true" textColor="0x0E7490"/>
+
+        <e:Image width="152" height="40" left="162" top="54" scale9Grid="36,24,108,24" source="ui_hud_pill_png"/>
+        <e:Image source="coin_png" width="26" height="26" left="180" top="61"/>
+        <e:Label id="coinLabel" text="0" left="212" top="64" size="18" bold="true" textColor="0xB45309"/>
+    </e:Group>
+
+    <!-- 顶部右：亮金珍珠圆钮（音效 & 暂停） -->
+    <e:Button id="muteBtn" top="22" right="100" width="64" height="64" skinName="BtnCircleSkin"/>
+    <e:Button id="pauseBtn" top="22" right="22" width="64" height="64" skinName="BtnCircleSkin"/>
+
+    <!-- 无双觉醒亮白金边能量槽 + 青龙珠徽章 -->
+    <e:Group top="130" left="24" right="24" height="38" touchEnabled="false">
+        <e:Image left="14" right="0" verticalCenter="0" height="30" scale9Grid="19,12,522,14" source="ui_bar_bg_png"/>
+        <e:Image id="feverFillImg" left="20" verticalCenter="0" width="0" height="20" scale9Grid="13,8,522,10" source="ui_bar_fill_pink_png"/>
+        <e:Image source="ui_icon_fever_png" width="38" height="38" left="0" verticalCenter="0"/>
+        <e:Label id="feverLabel" text="无双觉醒" horizontalCenter="8" verticalCenter="0" size="16" bold="true"
+                 textColor="0x4A2B13" stroke="2" strokeColor="0xFFFDF5"/>
+    </e:Group>
+
+    <!-- 连击与状态提示 -->
+    <e:Label id="comboLabel" text="" left="28" top="176" size="24" bold="true"
+             textColor="0xFFE699" stroke="2" strokeColor="0x2B1D12" touchEnabled="false"/>
+    <e:Label id="buffLabel" text="" right="28" top="178" size="19"
+             textColor="0xD6F5FA" stroke="1" strokeColor="0x1E262B" textAlign="right" touchEnabled="false"/>
+
+    <!-- 穿云箭预警 -->
+    <e:Image id="warningBadge" source="ui_warning_badge_png" right="18" top="400" width="64" height="64" visible="false" touchEnabled="false"/>
+
+    <!-- 底部：新国风轻量化悬浮圆章按键（对齐参考图底部「重置 / 一键穿戴」圆章风格，不遮挡场景） -->
+    <e:Group bottom="28" left="34" right="34" height="122" touchThrough="true">
+        <e:Button id="slideBtn" label="" left="0" top="0" width="92" height="92" skinName="BtnCircleSkin"/>
+        <e:Image source="ui_icon_slide_png" width="42" height="42" left="25" top="25" touchEnabled="false"/>
+        <e:Label text="滑铲" left="0" width="92" bottom="0" size="20" bold="true" textAlign="center"
+                 textColor="0xF5EAD4" stroke="2" strokeColor="0x2B2016" touchEnabled="false"/>
+
+        <e:Button id="jumpBtn" label="" right="0" top="0" width="92" height="92" skinName="BtnCircleSkin"/>
+        <e:Image source="ui_icon_jump_png" width="42" height="42" right="25" top="25" touchEnabled="false"/>
+        <e:Label text="跳跃" right="0" width="92" bottom="0" size="20" bold="true" textAlign="center"
+                 textColor="0xF5EAD4" stroke="2" strokeColor="0x2B2016" touchEnabled="false"/>
+    </e:Group>
+</e:Skin>

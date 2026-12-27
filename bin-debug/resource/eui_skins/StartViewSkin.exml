@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<e:Skin class="StartViewSkin" width="720" height="1440" xmlns:e="http://ns.egret.com/eui">
+    <!-- 顶部左：晴朗明快珍珠白金边最高战绩胶囊 -->
+    <e:Group top="28" left="24" width="336" height="52" touchEnabled="false">
+        <e:Image width="100%" height="100%" scale9Grid="36,24,108,24" source="ui_hud_pill_png"/>
+        <e:Image source="ui_icon_trophy_png" width="32" height="32" left="18" verticalCenter="0"/>
+        <e:Label id="bestScoreLabel" text="最高 0" left="56" verticalCenter="0" size="20" bold="true" textColor="0x4A2B13"/>
+        <e:Label id="bestDistLabel" text="最远 0 m" right="22" verticalCenter="0" size="18" bold="true" textColor="0x0E7490"/>
+    </e:Group>
+
+    <!-- 顶部右：晴朗亮金圆钮 -->
+    <e:Button id="muteBtn" top="22" right="24" width="66" height="66" skinName="BtnCircleSkin"/>
+
+    <!-- 上方中央：晴朗暖白金边国潮匾额（朱红喜庆标题 + 青玉副标题） -->
+    <e:Group top="148" horizontalCenter="0" width="580" height="200" touchEnabled="false">
+        <e:Image source="ui_logo_banner_png" width="580" height="200" horizontalCenter="0" top="0"/>
+        <e:Label text="天天酷跑" horizontalCenter="0" top="50" size="56" bold="true"
+                 textColor="0xC23616" stroke="3" strokeColor="0xFFFDF5"/>
+        <e:Label text="国潮三国 · 幻想酷跑" horizontalCenter="0" top="122" size="20" bold="true"
+                 textColor="0x0E7490" stroke="2" strokeColor="0xFFFDF5"/>
+    </e:Group>
+
+    <!-- 底部：阳光金主按钮 -->
+    <e:Button id="startBtn" label="踏 云 出 征" bottom="140" horizontalCenter="0" width="320" height="86" skinName="BtnGreenSkin"/>
+
+    <e:Group bottom="62" horizontalCenter="0" width="620" height="48" touchEnabled="false">
+        <e:Image width="100%" height="100%" scale9Grid="36,24,108,24" source="ui_hud_pill_png" alpha="0.94"/>
+        <e:Label text="左半屏 滑铲 / 速降  ·  右半屏 跳跃（短按低跳 · 长按高跳）"
+                 horizontalCenter="0" verticalCenter="0" size="16" bold="true" textColor="0x4A2B13"/>
+    </e:Group>
+</e:Skin>

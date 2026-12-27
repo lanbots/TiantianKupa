@@ -1,0 +1,189 @@
+{
+  "frameRate": 24,
+  "name": "Runner",
+  "version": "5.5",
+  "compatibleVersion": "5.5",
+  "armature": [
+    {
+      "type": "Armature",
+      "frameRate": 24,
+      "name": "Runner",
+      "aabb": { "x": -75, "y": -135, "width": 150, "height": 140 },
+      "bone": [
+        { "name": "root" },
+        { "name": "body", "parent": "root", "transform": { "x": 0, "y": -56, "scX": 0.50, "scY": 0.50 } }
+      ],
+      "slot": [
+        { "name": "hero", "parent": "body" }
+      ],
+      "skin": [
+        {
+          "slot": [
+            {
+              "name": "hero",
+              "display": [
+                { "name": "run_1", "transform": { "x": 0, "y": -8 } },
+                { "name": "run_2", "transform": { "x": 0, "y": -8 } },
+                { "name": "run_3", "transform": { "x": 0, "y": -8 } },
+                { "name": "run_4", "transform": { "x": 0, "y": -8 } },
+                { "name": "jump",  "transform": { "x": 0, "y": -8 } },
+                { "name": "fall",  "transform": { "x": 0, "y": -8 } },
+                { "name": "slide", "transform": { "x": 0, "y": -2 } },
+                { "name": "dash",  "transform": { "x": 0, "y": -8 } }
+              ]
+            }
+          ]
+        }
+      ],
+      "animation": [
+        {
+          "name": "run",
+          "duration": 16,
+          "playTimes": 0,
+          "bone": [
+            {
+              "name": "body",
+              "translateFrame": [
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "y": 2 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "y": -6 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "y": 2 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "y": -6 }
+              ],
+              "scaleFrame": [
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "x": 0.98, "y": 1.03 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "x": 1.03, "y": 0.97 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "x": 0.98, "y": 1.03 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "x": 1.03, "y": 0.97 }
+              ]
+            }
+          ],
+          "slot": [
+            {
+              "name": "hero",
+              "displayFrame": [
+                { "duration": 4, "value": 0 },
+                { "duration": 4, "value": 1 },
+                { "duration": 4, "value": 2 },
+                { "duration": 4, "value": 3 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "jump",
+          "duration": 10,
+          "playTimes": 1,
+          "bone": [
+            {
+              "name": "body",
+              "translateFrame": [
+                { "duration": 4, "curve": [0, 0, 0.58, 1], "y": -8 },
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "y": -4 }
+              ],
+              "scaleFrame": [
+                { "duration": 4, "curve": [0, 0, 0.58, 1], "x": 0.92, "y": 1.09 },
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "x": 1.0, "y": 1.0 }
+              ]
+            }
+          ],
+          "slot": [
+            { "name": "hero", "displayFrame": [{ "duration": 10, "value": 4 }] }
+          ]
+        },
+        {
+          "name": "double_jump",
+          "duration": 12,
+          "playTimes": 1,
+          "bone": [
+            {
+              "name": "body",
+              "rotateFrame": [
+                { "duration": 6, "curve": [0, 0, 0.58, 1], "rotate": 180 },
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "rotate": 360 }
+              ]
+            }
+          ],
+          "slot": [
+            { "name": "hero", "displayFrame": [{ "duration": 12, "value": 4 }] }
+          ]
+        },
+        {
+          "name": "fall",
+          "duration": 12,
+          "playTimes": 0,
+          "bone": [
+            {
+              "name": "body",
+              "translateFrame": [
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "y": -3 },
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "y": 2 }
+              ],
+              "rotateFrame": [
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "rotate": 2 },
+                { "duration": 6, "curve": [0.42, 0, 0.58, 1], "rotate": 6 }
+              ]
+            }
+          ],
+          "slot": [
+            { "name": "hero", "displayFrame": [{ "duration": 12, "value": 5 }] }
+          ]
+        },
+        {
+          "name": "slide",
+          "duration": 10,
+          "playTimes": 0,
+          "bone": [
+            {
+              "name": "body",
+              "translateFrame": [{ "duration": 10, "y": 10 }],
+              "scaleFrame": [
+                { "duration": 5, "curve": [0.42, 0, 0.58, 1], "x": 1.02, "y": 0.98 },
+                { "duration": 5, "curve": [0.42, 0, 0.58, 1], "x": 1.05, "y": 0.96 }
+              ]
+            }
+          ],
+          "slot": [
+            { "name": "hero", "displayFrame": [{ "duration": 10, "value": 6 }] }
+          ]
+        },
+        {
+          "name": "dash",
+          "duration": 8,
+          "playTimes": 0,
+          "bone": [
+            {
+              "name": "body",
+              "translateFrame": [
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "y": -6 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "y": -11 }
+              ],
+              "scaleFrame": [
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "x": 1.03, "y": 0.97 },
+                { "duration": 4, "curve": [0.42, 0, 0.58, 1], "x": 1.07, "y": 0.95 }
+              ]
+            }
+          ],
+          "slot": [
+            { "name": "hero", "displayFrame": [{ "duration": 8, "value": 7 }] }
+          ]
+        },
+        {
+          "name": "dead",
+          "duration": 10,
+          "playTimes": 1,
+          "bone": [
+            {
+              "name": "body",
+              "translateFrame": [{ "duration": 10, "curve": [0, 0, 0.58, 1], "y": 14 }],
+              "rotateFrame": [{ "duration": 10, "curve": [0, 0, 0.58, 1], "rotate": -72 }]
+            }
+          ],
+          "slot": [
+            { "name": "hero", "displayFrame": [{ "duration": 10, "value": 5 }] }
+          ]
+        }
+      ],
+      "defaultActions": [{ "gotoAndPlay": "run" }]
+    }
+  ]
+}
